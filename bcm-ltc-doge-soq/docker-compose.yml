@@ -1,5 +1,5 @@
 x-runtime: &runtime
-  image: ghcr.io/doch2020/bcm-ltc-doge-soq:0.1.0-beta.1@sha256:37b1d83e66165aec66a6a54dbfaaac706afe96e673658d637e22146d2c51f274
+  image: ghcr.io/doch2020/bcm-ltc-doge-soq:0.1.0-beta.2@sha256:d0dc78212cddd4524750bd5bc0e853298b12f58314c9a92a5f07f3bc05d2b33b
   platform: linux/amd64
   user: "1000:1000"
   init: true
